@@ -1,0 +1,10 @@
+name: ara6052
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cleaning & Collection Organizer — registry of construction debris and bulky waste disposal (ARA 6052, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6052:
+    main: src/main.cr
