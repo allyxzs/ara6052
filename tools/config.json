@@ -1,0 +1,33 @@
+{
+ "n": 6052,
+ "name": "Cleaning & Collection Organizer",
+ "function": "Registry of construction debris and bulky waste disposal",
+ "palette": "#fbbf24",
+ "layout": "ledger",
+ "port": 60520,
+ "defaults": [
+  40.0,
+  10.0,
+  4.0,
+  5.0
+ ],
+ "result": [
+  30,
+  6.0,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Bulky items to register",
+  "Already registered",
+  "Items registered per week",
+  "Weeks of registry"
+ ],
+ "outputs": [
+  "Still to register",
+  "Needed per week",
+  "Projected registered",
+  "Registry progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 84 h52 l14-22 h14 v22\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"42\" cy=\"92\" r=\"8\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"5\"/><circle cx=\"86\" cy=\"92\" r=\"8\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"5\"/><path d=\"M30 84 V52 h34 v32 M38 52 l8-14 h18\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
